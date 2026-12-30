@@ -6,12 +6,13 @@ AI・開発ツール、Web開発、個人開発、エンジニアのキャリア
 
 ## 最新号
 
-**[Livewire・CakePHPとNode.js依存ライブラリの脆弱性・OpenCodeの更新｜2026年12月30日](2026-12-30.md)**
+**[GitHub Actionsの実行遅延・Vite+の安全性・LaravelとSupabaseの更新・Next.jsの型チェック改善｜2026年12月31日](2026-12-31.md)**
 
 ## アーカイブ
 
 ### 2026年12月
 
+- [GitHub Actionsの実行遅延・Vite+の安全性・LaravelとSupabaseの更新・Next.jsの型チェック改善｜2026年12月31日](2026-12-31.md)
 - [Livewire・CakePHPとNode.js依存ライブラリの脆弱性・OpenCodeの更新｜2026年12月30日](2026-12-30.md)
 - [node-forgeのセキュリティ修正・AIモデルの自動選択・スマホでのクラウド開発｜2026年12月29日](2026-12-29.md)
 - [Next.jsのAI開発支援・Codex Securityの変更・PHP 8.2のサポート終了｜2026年12月28日](2026-12-28.md)
